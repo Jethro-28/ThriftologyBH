@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --brand-primary: #a10f2b;
+        --brand-primary-deep: #7d0e23;
+        --brand-accent: #111827;
+        --brand-soft: #fff8f6;
+        --brand-surface: #fffdfc;
+        --brand-border: #f6c7bf;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        @apply bg-rose-50 text-slate-900 antialiased;
+    }
+
+    ::selection {
+        background: rgba(161, 15, 43, 0.18);
+    }
+}
+
+@layer components {
+    .market-shell {
+        background:
+            radial-gradient(circle at top left, rgba(161, 15, 43, 0.18), transparent 26%),
+            radial-gradient(circle at top right, rgba(217, 119, 6, 0.14), transparent 24%),
+            radial-gradient(circle at 50% 30%, rgba(244, 63, 94, 0.09), transparent 30%),
+            linear-gradient(180deg, #fff8f6 0%, #fffdfc 26%, #fffaf2 54%, #f8fafc 100%);
+    }
+
+    .market-container {
+        @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+    }
+
+    .market-card {
+        @apply rounded-[1.5rem] border border-rose-100/80 bg-white/95 shadow-[0_20px_50px_-34px_rgba(88,28,45,0.28)];
+    }
+
+    .market-pill {
+        @apply inline-flex items-center rounded-full border border-rose-200 bg-rose-50 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-rose-800;
+    }
+
+    .market-section-title {
+        @apply text-2xl font-black tracking-tight text-slate-900 sm:text-3xl;
+    }
+
+    .market-section-copy {
+        @apply mt-2 max-w-2xl text-sm leading-6 text-slate-600;
+    }
+
+    .market-action {
+        @apply inline-flex items-center justify-center rounded-xl bg-gradient-to-r from-rose-900 via-rose-800 to-amber-600 px-4 py-2.5 text-sm font-bold text-white shadow-[0_16px_38px_-24px_rgba(127,29,29,0.65)] transition hover:from-rose-800 hover:to-amber-500;
+    }
+
+    .market-action-secondary {
+        @apply inline-flex items-center justify-center rounded-xl border border-rose-200/80 bg-white/90 px-4 py-2.5 text-sm font-bold text-slate-700 transition hover:border-rose-300 hover:text-rose-800;
+    }
+}
+
+[x-cloak] {
+    display: none;
+}
